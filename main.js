@@ -14,8 +14,12 @@ import { movePaddle } from "./src/move_paddle.js";
 import { initialBall } from "./src/set_ball.js";
 import { initialPaddle } from "./src/set_paddle.js";
 
+const takingInput = () => {
+  return prompt("Input");
+};
+
 const changePaddle = (size) => {
-  const input = prompt("input");
+  const input = takingInput();
   clearPaddle(size, BOARD);
   clearBall(ball, BOARD);
   movePaddle(input, paddel, ball, BOARD);
